@@ -7,7 +7,7 @@ This documentation provides instructions on using the VisionPro samples to contr
 The following sample is provided:
 
 * **AcquireColorAndRangeImages**  
-  Acquires 2D and depth data and generates 2D image and depth map.
+  Obtain 2D and depth data and generate the Cognex-format 2D image (CogImage24PlanarColor) and depth map (CogImage16Range).
 
 ## Instructions
 
