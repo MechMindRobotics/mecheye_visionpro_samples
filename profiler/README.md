@@ -7,9 +7,9 @@ This documentation provides instructions on using the VisionPro samples to contr
 The following samples are provided:
 
 * **AcquireIntensityAndRangeImagesEncoder**  
-  Acquires intensity and depth data and generates intensity and range images. Use this sample if the scanning is triggered by an encoder.
+  Trigger line scans with an encoder, obtain intensity and depth data, and generate the Cognex-format intensity image (CogImage8Grey) and depth map (CogImage16Range).
 * **AcquireIntensityAndRangeImagesFixedRate**  
-  Acquires intensity and depth data and generates intensity and range images. Use this sample if the scanning is triggered at a fixed rate.
+  Trigger line scans at a fixed rate, obtain intensity and depth data, and generate the Cognex-format intensity image (CogImage8Grey) and depth map (CogImage16Range).
 
 ## Instructions
 
@@ -30,20 +30,15 @@ The dynamic-link libraries of Mech-Eye SDK must be copied to the installation pa
 
 1. Go to the installation path of Mech-Eye SDK and open the following folder: *xxx/Mech-Eye SDK-x.x.x/API/dll*
 
-2. Copy the following 2 DLL files in the above folder:
-
-   * **MechEyeApi.dll**
-   * **MechEyeApiWrapper.dll**
+2. Copy all the **.dll** files in the above folder.
 
 3. Go to the installation path of VisionPro, open the **bin** folder, and paste the DLL files there.
 
 4. Go to the installation path of Mech-Eye SDK and open the following folder: *xxx/Mech-Eye SDK-x.x.x/API/dll/net48*
 
-5. Copy the following DLL file in the above folder:
+5. Copy all files and folders in the above folder.
 
-   * **MechEyeApiNet.dll**
-
-6. Go to the installation path of VisionPro, open the **bin** folder, and paste the DLL file there.
+6. Go to the installation path of VisionPro, open the **bin** folder, and paste the files and folders there.
 
 ### Configure Script Reference
 
