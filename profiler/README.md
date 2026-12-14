@@ -7,9 +7,9 @@ This documentation provides instructions on using the VisionPro samples to contr
 The following samples are provided:
 
 * **AcquireIntensityAndRangeImagesEncoder**  
-  Acquires intensity and depth data and generates intensity and range images. Use this sample if the scanning is triggered by an encoder.
+  Trigger line scans with an encoder, obtain intensity and depth data, and generate the Cognex-format intensity image (CogImage8Grey) and depth map (CogImage16Range).
 * **AcquireIntensityAndRangeImagesFixedRate**  
-  Acquires intensity and depth data and generates intensity and range images. Use this sample if the scanning is triggered at a fixed rate.
+  Trigger line scans at a fixed rate, obtain intensity and depth data, and generate the Cognex-format intensity image (CogImage8Grey) and depth map (CogImage16Range).
 
 ## Instructions
 
